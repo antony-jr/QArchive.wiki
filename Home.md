@@ -10,6 +10,7 @@ in a **single header file** , So integrating QArchive in your Qt5 project is sim
 **QArchive** is self-contained inside the **QArchive** namespace where you can find all   
 the functions of QArchive , browse through the wiki to find out more about each class!
 
-#### namespace QArchive {
+### namespace QArchive {
+ * [Extractor](#)
 
-#### } 
+### } 
