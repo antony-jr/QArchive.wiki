@@ -1,0 +1,1 @@
+Takes care of extraction of archives with the help of libarchive.
