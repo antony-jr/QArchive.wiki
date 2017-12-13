@@ -3,6 +3,6 @@ Welcome to the QArchive wiki!
 QArchive is a C++ Cross-Platform helper library that Modernizes libarchive using Qt5.   
 Simply extracts 7z  , Tarballs  , RAR and other supported formats by libarchive.   
 
-QArchive not just helps Qt Programs to interact with libarchive but also make it   
-non-blocking and supports traditional signals and slots! And QArchive just comes   
-in a single header file , So integrating QArchive in your Qt5 project is simple.
+QArchive not just helps Qt Programs to interact with **libarchive** but also make it   
+**non-blocking** and **supports traditional signals and slots!** And QArchive just comes   
+in a **single header file** , So integrating QArchive in your Qt5 project is simple.
