@@ -6,3 +6,6 @@ Simply extracts **7z**  , **Tarballs**  , **RAR** and other supported formats by
 QArchive not just helps Qt Programs to interact with **libarchive** but also make it   
 **non-blocking** and **supports traditional signals and slots!** And QArchive just comes   
 in a **single header file** , So integrating QArchive in your Qt5 project is simple.
+
+**QArchive** is self-contained inside the **QArchive** namespace where you can find all   
+the functions of QArchive , browse through the wiki to find out more about each class!
