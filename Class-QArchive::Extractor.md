@@ -32,3 +32,10 @@ This class runs on a seperate thread to avoid blocking by **libarchive**.
 
 
 ## Usage 
+
+The Extractor Class is inherited from QThread and thus it runs in a seperate thread , this   
+prevents **libarchive** from blocking your main thread.   
+
+**Just three steps to extract any file that is supported by libarchvie**
+
+**Note:** Examples can be found in the examples tree of this repo.
