@@ -2,7 +2,9 @@ The Extractor Takes care of **extraction** of archives with the help of libarchi
 This class runs on a seperate thread to avoid blocking by **libarchive**.
 
 ## Table of Contents
+* [Class Anatomy](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Extractor#class-anatomy)
 * [Handling error's](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Extractor#handling-errors)
+* [A Universal Extractor](#)
 
 
 # Class Anatomy
