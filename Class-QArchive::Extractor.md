@@ -69,6 +69,6 @@ Connect Your Callbacks!
 **Step #3:**
 Start the extraction! This does not block your main thread.   
 ```
- e.start();
+ Archive.start();
  qDebug() << "Its Non-Blocking!";
 ```
