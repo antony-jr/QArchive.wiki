@@ -54,3 +54,21 @@ Construct the Extractor Class!
   return app.exec();
  }
 ```
+
+**Step #2:**
+Connect Your Callbacks!   
+```
+ // emitted when all extraction is finished 
+ QObject::connect(&Archive , &QArchive::Extractor::finished , [&](){
+          qDebug() << "Finished all extraction!";
+          app.quit();
+ });
+
+```
+
+**Step #3:**
+Start the extraction! This does not block your main thread.   
+```
+ e.start();
+ qDebug() << "Its Non-Blocking!";
+```
