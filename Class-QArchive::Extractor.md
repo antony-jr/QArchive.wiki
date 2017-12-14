@@ -3,7 +3,7 @@ This class runs on a seperate thread to avoid blocking by **libarchive**.
 
 ## Table of Contents
 * [Class Anatomy](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Extractor#class-anatomy)
-* [Usage of Extractor]()
+* [Usage of Extractor](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Extractor#usage)
 * [Handling error's](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Extractor#handling-errors)
 * [A Universal Extractor](#)
 
