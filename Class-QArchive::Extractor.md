@@ -72,3 +72,13 @@ Start the extraction! This does not block your main thread.
  Archive.start();
  qDebug() << "Its Non-Blocking!";
 ```
+
+# Handling error's
+
+| Error Code                       	| Meaning                                                                 	|
+|----------------------------------	|-------------------------------------------------------------------------	|
+| QArchive::NO_ARCHIVE_ERROR       	| No Problem in the archive , successfully extracted.                     	|
+| QArchive::ARCHIVE_QUALITY_ERROR  	| Corrupted archive , cannot extract.                                     	|
+| QArchive::ARCHIVE_READ_ERROR     	| Cannot find the archive in the mentioned path or some other read error. 	|
+| QArchive::ARCHIVE_UNCAUGHT_ERROR 	| Unknown error.                                                          	|
+
