@@ -90,25 +90,25 @@ type of error you are dealing with.
 
 ```
 // emitted when something goes wrong
-        QObject::connect(&e , &QArchive::Extractor::error , [&](short code , QString file){
-                switch(code){
-                case QArchive::ARCHIVE_READ_ERROR:
-                                qDebug() << "unable to find archive :: " << file;
-                                app.quit();
-                                break;
-                case QArchive::ARCHIVE_QUALITY_ERROR:
-                                qDebug() << "bad archive! :: " << file;
-                                app.quit();
-                                break;
-                case QArchive::ARCHIVE_UNCAUGHT_ERROR:
-                                qDebug() << "fatal error. :: " << file;
-                                app.quit();
-                                break;
-                default:
-                                qDebug() << "unknown error. :: " << file;
-                                app.quit();
-                                break;
-                }
-        });
+QObject::connect(&e , &QArchive::Extractor::error , [&](short code , QString file){
+     switch(code){
+       case QArchive::ARCHIVE_READ_ERROR:
+              qDebug() << "unable to find archive :: " << file;
+              app.quit();
+              break;
+       case QArchive::ARCHIVE_QUALITY_ERROR:
+              qDebug() << "bad archive! :: " << file;
+              app.quit();
+              break;
+       case QArchive::ARCHIVE_UNCAUGHT_ERROR:
+              qDebug() << "fatal error. :: " << file;
+              app.quit();
+              break;
+       default:
+              qDebug() << "unknown error. :: " << file;
+              app.quit();
+              break;
+  }
+});
 ```
 
