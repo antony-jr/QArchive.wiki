@@ -80,5 +80,35 @@ Start the extraction! This does not block your main thread.
 | QArchive::NO_ARCHIVE_ERROR       	| No Problem in the archive , successfully extracted.                     	|
 | QArchive::ARCHIVE_QUALITY_ERROR  	| Corrupted archive , cannot extract.                                     	|
 | QArchive::ARCHIVE_READ_ERROR     	| Cannot find the archive in the mentioned path or some other read error. 	|
-| QArchive::ARCHIVE_UNCAUGHT_ERROR 	| Unknown error.                                                          	|
+| QArchive::ARCHIVE_UNCAUGHT_ERROR 	| Unknown error.                                                          	|   
+
+These error codes are passed to **error signal** by the Extractor with the corresponding filename,   
+So all you have to do is to connect your callback to this signal and use the error codes to find the   
+type of error you are dealing with.
+
+**Like this**   
+
+```
+// emitted when something goes wrong
+        QObject::connect(&e , &QArchive::Extractor::error , [&](short code , QString file){
+                switch(code){
+                case QArchive::ARCHIVE_READ_ERROR:
+                                qDebug() << "unable to find archive :: " << file;
+                                app.quit();
+                                break;
+                case QArchive::ARCHIVE_QUALITY_ERROR:
+                                qDebug() << "bad archive! :: " << file;
+                                app.quit();
+                                break;
+                case QArchive::ARCHIVE_UNCAUGHT_ERROR:
+                                qDebug() << "fatal error. :: " << file;
+                                app.quit();
+                                break;
+                default:
+                                qDebug() << "unknown error. :: " << file;
+                                app.quit();
+                                break;
+                }
+        });
+```
 
