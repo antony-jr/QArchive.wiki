@@ -31,11 +31,22 @@ This class runs on a seperate thread to avoid blocking by **libarchive**.
 | void error(short , const QString&) 	| Emitted when something goes wrong! This does provide the filename. 	|   
 
 
-## Usage 
+# Usage 
 
 The Extractor Class is inherited from QThread and thus it runs in a seperate thread , this   
 prevents **libarchive** from blocking your main thread.   
 
 **Just three steps to extract any file that is supported by libarchvie**
 
-**Note:** Examples can be found in the examples tree of this repo.
+**Note:** examples can be found in the examples tree of this repo.
+
+**Step #1:**   
+Construct the Extractor Class!   
+```
+ #include "QArchive.hpp"
+   ...
+   ...
+ int main(){
+  QArchive::Extractor Archive("test.7z");
+  return 0;
+ }
