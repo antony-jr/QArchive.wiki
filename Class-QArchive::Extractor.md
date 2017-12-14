@@ -22,4 +22,13 @@ This class runs on a seperate thread to avoid blocking by **libarchive**.
 |------------------	|-----------------------------------------------------------	|
 | void stop(void)  	| Stops or pauses the extractor. (Inherited from QThread)   	|  
 
+### Signals
+
+| void finished()                    	| Emitted when all extraction job is done.                           	|
+|------------------------------------	|--------------------------------------------------------------------	|
+| void extracting(const QString&)    	| Emitted with the filename beign extracted.                         	|
+| void extracted(const QString&)     	| Emitted with the filename that has been extracted.                 	|
+| void error(short , const QString&) 	| Emitted when something goes wrong! This does provide the filename. 	|   
+
+
 
