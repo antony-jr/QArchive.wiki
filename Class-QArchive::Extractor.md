@@ -116,6 +116,21 @@ QObject::connect(&e , &QArchive::Extractor::error , [&](short code , QString fil
 
 # A Universal Extractor with QArchive
 
+**universal_extractor.pro**   
+```
+TEMPLATE = app
+TARGET = extraction
+LIBS += -larchive
+INCLUDEPATH += . /path/to/QArchive-header /path/to/libarchive-headers
+DEFINES += QT_DEPRECATED_WARNINGS
+QT += core
+
+SOURCES += main.cpp
+HEADERS += path/to/QArchive.hpp
+
+```
+
+**main.cpp**   
 ```
 #include <QCoreApplication>
 #include <QDebug>
@@ -127,7 +142,8 @@ int main(int argc , char** argv)
    /*
     * 1.Construct
     */
-   QArchive::Extractor e("test.7z");
+   if(argc == 1){ return -1; } 
+   QArchive::Extractor e(argv[1]);
 
 
    /*
@@ -177,4 +193,12 @@ int main(int argc , char** argv)
   qDebug() << "Its Non-Blocking!";
   return app.exec();
 }
+```
+
+**Compiling with QMake**   
+```
+ $ mkdir build
+ $ cd build
+ $ qmake ../universal_extractor.pro
+ $ make -j4
 ```
