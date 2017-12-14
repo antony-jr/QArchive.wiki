@@ -16,3 +16,10 @@ This class runs on a seperate thread to avoid blocking by **libarchive**.
 | void addArchive(const QStringList&) | Add a set of archives to the queue.                     |
 | void removeArchive(const QString&)  | Remove's a archive from the queue matching the QString. |
 
+### Slots
+
+| void start(void) 	| Starts or resumes the extractor. (Inherited from QThread) 	|
+|------------------	|-----------------------------------------------------------	|
+| void stop(void)  	| Stops or pauses the extractor. (Inherited from QThread)   	|  
+
+
