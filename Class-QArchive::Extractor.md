@@ -1,6 +1,9 @@
 The Extractor Takes care of **extraction** of archives with the help of libarchive.   
 This class runs on a seperate thread to avoid blocking by **libarchive**.
 
+## Table of Contents
+* [Handling error's](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Extractor#handling-errors)
+
 ### Constructors
 
 | Extractor(QObject *parent = NULL) |                                                                                   |
