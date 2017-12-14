@@ -46,7 +46,11 @@ Construct the Extractor Class!
  #include "QArchive.hpp"
    ...
    ...
- int main(){
+ int main(int argc , char** argv){
+  QCoreApplication app(argc , argv);
+     ...
   QArchive::Extractor Archive("test.7z");
-  return 0;
+     ...
+  return app.exec();
  }
+```
