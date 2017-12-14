@@ -31,4 +31,4 @@ This class runs on a seperate thread to avoid blocking by **libarchive**.
 | void error(short , const QString&) 	| Emitted when something goes wrong! This does provide the filename. 	|   
 
 
-
+## Usage 
