@@ -84,12 +84,7 @@ Start the extraction! This does not block your main thread.
 
 # Handling error's
 
-| Error Code                       	| Meaning                                                                 	|
-|----------------------------------	|-------------------------------------------------------------------------	|
-| QArchive::NO_ARCHIVE_ERROR       	| No Problem in the archive , successfully extracted.                     	|
-| QArchive::ARCHIVE_QUALITY_ERROR  	| Corrupted archive , cannot extract.                                     	|
-| QArchive::ARCHIVE_READ_ERROR     	| Cannot find the archive in the mentioned path or some other read error. 	|
-| QArchive::ARCHIVE_UNCAUGHT_ERROR 	| Unknown error.                                                          	|   
+Take a look at **QArchive error codes** [here](#)
 
 These error codes are passed to **error signal** by the Extractor with the corresponding filename,   
 So all you have to do is to connect your callback to this signal and use the error codes to find the   
@@ -152,7 +147,7 @@ int main(int argc , char** argv)
     * 1.Construct
     */
    if(argc == 1){ return -1; } 
-   QArchive::Extractor e(argv[1]);
+   QArchive::Extractor e(QString(argv[1]));
 
 
    /*
