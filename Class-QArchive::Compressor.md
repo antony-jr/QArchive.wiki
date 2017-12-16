@@ -4,6 +4,8 @@ This class runs on a seperate thread to avoid blocking by **libarchive**.
 ## Table of Contents
 * [Class Anatomy](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Compressor#class-anatomy)
 * [Usage](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Compressor#usage)
+* [Handling error's](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Extractor#handling-errors)
+* [A Simple Example](#Example)
 
 # Class Anatomy
 
