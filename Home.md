@@ -12,6 +12,7 @@ the functions of QArchive , browse through the wiki to find out more about each 
 
 ### namespace QArchive {
  * [Enum Error Codes](https://github.com/antony-jr/QArchive/wiki/Error-codes)
+ * [Enum Archive Types](https://github.com/antony-jr/QArchive/wiki/Archive-Types)
  * [Class Extractor](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Extractor)
  * [Class Compressor](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Compressor)
 ### } 
