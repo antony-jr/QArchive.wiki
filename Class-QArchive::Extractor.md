@@ -84,7 +84,7 @@ Start the extraction! This does not block your main thread.
 
 # Handling error's
 
-Take a look at **QArchive error codes** [here](#)
+Take a look at **QArchive error codes** [here](https://github.com/antony-jr/QArchive/wiki/Error-Codes)
 
 These error codes are passed to **error signal** by the Extractor with the corresponding filename,   
 So all you have to do is to connect your callback to this signal and use the error codes to find the   
