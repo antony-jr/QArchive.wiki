@@ -3,6 +3,7 @@ This class runs on a seperate thread to avoid blocking by **libarchive**.
 
 ## Table of Contents
 * [Class Anatomy](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Compressor#class-anatomy)
+* [Usage](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Compressor#usage)
 
 # Class Anatomy
 
@@ -36,3 +37,69 @@ This class runs on a seperate thread to avoid blocking by **libarchive**.
 | void compressing(const QString&)    	| Emitted with the filename beign compressing.                         	|
 | void compressed(const QString&)     	| Emitted with the filename that has been compressed.                 	|
 | void error(short , const QString&) 	| Emitted when something goes wrong! This does provide the filename. 	|   
+
+# Usage
+**Step #1** : Construct
+```
+QArchive::Compressor c("test.7z" , "TestDir");
+```
+
+**Step #2** : Connect Callbacks.
+```
+QObject::connect(&c , &QArchive::Compressor::finished , [&]()
+{
+     qDebug() << "All Jobs are done!";
+     QCoreApplication::quit();
+});
+```
+
+**Step #3** : start the QThread.
+```
+c.start()
+```
+
+# Example
+
+```
+#include <QCoreApplication>
+#include <QDebug>
+#include "QArchive.hpp"
+
+int main(int argc , char** argv)
+{
+        QCoreApplication app(argc , argv);
+
+        /*
+         * 1.Construct
+        */
+        QArchive::Compressor e("test.7z" , "TestDir");
+        //                      Archive         |--> Can also
+        //                      can be               simply add
+        //                      detected             directories.
+        //                      with extension.
+
+        /*
+         * 2.Connect Callbacks
+        */
+
+        // emitted when all extraction is finished 
+        QObject::connect(&e , &QArchive::Compressor::finished , [&](){
+                qDebug() << "Finished all jobs";
+                app.quit();
+        });
+        QObject::connect(&e , &QArchive::Compressor::error , [&](short code , QString file)
+        {
+                qDebug() << "error code:: " << code << " :: " << file;
+                e.terminate();
+                app.quit();
+        });
+        /*
+         * 3.Start extraction!
+        */
+        e.start();
+
+        qDebug() << "Its Non-Blocking!";
+
+        return app.exec();
+}
+```
