@@ -12,5 +12,5 @@ the functions of QArchive , browse through the wiki to find out more about each 
 
 ### namespace QArchive {
  * [Class Extractor](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Extractor)
-
+ * [Class Compressor](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Compressor)
 ### } 
