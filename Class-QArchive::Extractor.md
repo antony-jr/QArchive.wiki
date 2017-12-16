@@ -33,7 +33,7 @@ This class runs on a seperate thread to avoid blocking by **libarchive**.
 
 | void start(void) 	| Starts or resumes the extractor. (Inherited from QThread) 	|
 |------------------	|-----------------------------------------------------------	|
-| void stop(void)  	| Stops or pauses the extractor. (Inherited from QThread)   	|  
+| Stoping and Terminating| Refer QtDocs for information on stoping QThread.   	|  
 
 ### Signals
 
