@@ -5,7 +5,7 @@ This class runs on a seperate thread to avoid blocking by **libarchive**.
 * [Class Anatomy](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Extractor#class-anatomy)
 * [Usage of Extractor](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Extractor#usage)
 * [Handling error's](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Extractor#handling-errors)
-* [Setting Output Path](#)
+* [Setting Output Path](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Extractor#destination-path)
 * [A Universal Extractor](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Extractor#a-universal-extractor-with-qarchive)
 
 
