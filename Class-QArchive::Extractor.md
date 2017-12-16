@@ -5,6 +5,7 @@ This class runs on a seperate thread to avoid blocking by **libarchive**.
 * [Class Anatomy](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Extractor#class-anatomy)
 * [Usage of Extractor](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Extractor#usage)
 * [Handling error's](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Extractor#handling-errors)
+* [Setting Output Path](#)
 * [A Universal Extractor](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Extractor#a-universal-extractor-with-qarchive)
 
 
@@ -16,6 +17,8 @@ This class runs on a seperate thread to avoid blocking by **libarchive**.
 |-----------------------------------|-----------------------------------------------------------------------------------|
 | Extractor(const QString&)         | Simply add a single archive , any format Most likely will be used for 7zip. |
 | Extractor(const QStringList&)     | Add all archives from the QStringList in order.                               |
+| Extractor(const QString& , const QString&) | Add a single archive and set the destination path.                  |
+| Extractor(const QStringList& , const QString&) | Add all archive from the QStringList and set the destination path.|
 
 
 ### Methods
@@ -24,6 +27,7 @@ This class runs on a seperate thread to avoid blocking by **libarchive**.
 |-------------------------------------|---------------------------------------------------------|
 | void addArchive(const QStringList&) | Add a set of archives to the queue.                     |
 | void removeArchive(const QString&)  | Remove's a archive from the queue matching the QString. |
+| void setDestination(const QString&) | set the Destination of the extracted files.              |
 
 ### Slots
 
@@ -37,6 +41,7 @@ This class runs on a seperate thread to avoid blocking by **libarchive**.
 |------------------------------------	|--------------------------------------------------------------------	|
 | void extracting(const QString&)    	| Emitted with the filename beign extracted.                         	|
 | void extracted(const QString&)     	| Emitted with the filename that has been extracted.                 	|
+| void status(const QString& ,const QString&)| Emitted with archive(1) and filename(2) beign writen.             |
 | void error(short , const QString&) 	| Emitted when something goes wrong! This does provide the filename. 	|   
 
 
