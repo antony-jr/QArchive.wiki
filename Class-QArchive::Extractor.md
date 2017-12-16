@@ -123,10 +123,10 @@ QObject::connect(&e , &QArchive::Extractor::error , [&](short code , QString fil
 
 # Destination Path
 
-Setting destination path will make **QArchive** extract the files to the directory user mentioned , its simply as   
-**extract to**
-You can set the destination path from the **constructor** or later by a **Method** , The **default** output path   
-is the programs **working directory**
+Setting destination path will make **QArchive** extract the files to the directory user mentioned , its   
+simply as **extract to**.   
+You can set the destination path from the **constructor** or later by a **Method** , The **default**   
+output path is the programs **working directory**
 
 **Through Constructor**
 ```
