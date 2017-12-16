@@ -11,6 +11,7 @@ in a **single header file** , So integrating QArchive in your Qt5 project is sim
 the functions of QArchive , browse through the wiki to find out more about each class!
 
 ### namespace QArchive {
+ * [Enum Error Codes](https://github.com/antony-jr/QArchive/wiki/Error-codes)
  * [Class Extractor](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Extractor)
  * [Class Compressor](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Compressor)
 ### } 
