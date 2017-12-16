@@ -22,6 +22,7 @@ This class runs on a seperate thread to avoid blocking by **libarchive**.
 | void removeFiles(const QString&)    | Remove's a files and folder from the list matching the QString. |
 | void removeFiles(const QStringList&)    | emove's a files and folder from the list matching the QStringList. |
 | void setArchive(const QString&)      | Sets the path for the new archive.                            |
+| void setArchiveFormat(short)         | Sets the format of the archive.                                |
 ### Slots
 
 | void start(void) 	| Starts or resumes the compression. (Inherited from QThread) 	|
