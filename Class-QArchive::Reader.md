@@ -76,7 +76,8 @@ int main(int argc, char** argv)
      * 2.Connect Callbacks
     */
 
-    QObject::connect(&e, &QArchive::Reader::archiveFiles, [&](QString archive, QStringList files) {
+    QObject::connect(&e, &QArchive::Reader::archiveFiles,
+    [&](QString archive, QStringList files) {
         qDebug() << archive << " :: ";
         qDebug() << files;
         e.quit();
@@ -84,7 +85,8 @@ int main(int argc, char** argv)
     });
 
     // emitted when something goes wrong
-    QObject::connect(&e, &QArchive::Reader::error, [&](short code, QString file) {
+    QObject::connect(&e, &QArchive::Reader::error,
+    [&](short code, QString file) {
         switch(code) {
         case QArchive::ARCHIVE_READ_ERROR:
             qDebug() << "unable to find archive :: " << file;
