@@ -41,7 +41,8 @@ QArchive::Reader ArchiveReader("test.7z");
 
 **Step #2** : Connect Callbacks.
 ```
-QObject::connect(&ArchiveReader, &QArchive::Reader::archiveFiles, [&](QString archive, QStringList files) {
+QObject::connect(&ArchiveReader, &QArchive::Reader::archiveFiles, 
+       [&](QString archive, QStringList files) {
         qDebug() << archive << " :: ";
         qDebug() << files;
         ArchiveReader.quit();
