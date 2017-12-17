@@ -15,4 +15,5 @@ the functions of QArchive , browse through the wiki to find out more about each 
  * [Enum Archive Types](https://github.com/antony-jr/QArchive/wiki/Archive-Types)
  * [Class Extractor](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Extractor)
  * [Class Compressor](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Compressor)
+ * [Class Reader](https://github.com/antony-jr/QArchive/wiki/Class-QArchive::Reader)
 ### } 
