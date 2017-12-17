@@ -5,7 +5,6 @@ The **Reader** makes it easy for you to list all files in an archive
 * [Class Anatomy](#class-anatomy)
 
 # Class Anatomy
-
 ### Constructors
 
 | Reader(QObject *parent = NULL) |                                                  |
