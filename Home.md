@@ -1,3 +1,6 @@
+
+# THIS IS DEPRICATED PLEASE GO TO HTTPS://ANTONY-JR.GITHUB.IO/QARCHIVE FOR THE OFFICIAL DOCS
+
 Welcome to the QArchive wiki!   
 
 QArchive is a C++ Cross-Platform helper library that Modernizes libarchive using Qt5.   
